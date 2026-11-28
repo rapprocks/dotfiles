@@ -18,6 +18,14 @@
 				"exec node \"$HOME/workspace/testing/akind-design-mcp/src/server.ts\""
 			],
 			"enabled": true
+		},
+		"solidcraft": {
+		  "command": [
+		    "/nix/store/gjc20myqxl6w126x8w0ccrrw9c03ivvd-solidcraft-0.45.0-rc.4/bin/solidcraft-cli",
+		    "mcp"
+		  ],
+		  "enabled": true,
+		  "type": "local"
 		}
 	}
 }

@@ -1,14 +1,17 @@
 {
-	"quiteStartup": true,
-	"lastChangelogVersion": "1.4.0",
-	"theme": "rosepine",
-	"defaultProvider": "github-copilot",
-	"defaultModel": "gemini-4-argon",
-	"packages": [
-		"npm:pi-markdown-preview",
-		"npm:pi-agent-browser-native",
-		"npm:@narumitw/pi-plan-mode"
-	],
-	"steeringMode": "all",
-	"hideThinkingBlock": true
+  "quiteStartup": true,
+  "lastChangelogVersion": "1.5.2",
+  "theme": "rosepine",
+  "defaultProvider": "github-copilot",
+  "defaultModel": "gemini-4-argon",
+  "packages": [
+    "npm:pi-markdown-preview",
+    "npm:pi-agent-browser-native",
+    "npm:@narumitw/pi-plan-mode"
+  ],
+  "steeringMode": "all",
+  "hideThinkingBlock": true,
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-agent-browser-native\",\"scope\":\"user\"}": "0.9.9"
+  }
 }

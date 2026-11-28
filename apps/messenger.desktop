@@ -1,10 +1,10 @@
 [Desktop Entry]
 Version=1.0
 Type=Application
-Comment=messenger
+Comment=Facebook Messenger
 Name=Messenger
-Exec=sh -c "brave --app='http://messenger.com'"
-Icon=fb-messenger
+Exec=sh -c "chromium --app='http://messenger.com'"
+Icon=facebook-messenger
 Terminal=false
 Categories=Internet
 StartupNotify=true

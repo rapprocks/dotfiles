@@ -175,6 +175,7 @@ binds {
     Mod+Shift+C { spawn "~/.dotfiles/scripts/reload-desktop.sh"; }
 
 		Mod+B hotkey-overlay-title="Open Bitwarden using RBW" {spawn "rofi-rbw" "--selector" "rofi" "--clipboarder" "wl-copy" "--typer" "wtype" "--action" "copy" "--prompt" "" "--no-help";}
+		Mod+period hotkey-overlay-title="Open emoji picker" {spawn "rofimoji" "--selector" "rofi" "--action" "copy";}
 
 		Mod+N hotkey-overlay-title="Close all notifications" {spawn "swaync-client" "--close-all";}
 
@@ -301,7 +302,7 @@ binds {
     Mod+BracketRight { consume-or-expel-window-right; }
 
     Mod+Comma  { consume-window-into-column; }
-    Mod+Period { expel-window-from-column; }
+    //Mod+Period { expel-window-from-column; }
 
     Mod+R { switch-preset-column-width; }
     Mod+Ctrl+R { reset-window-height; }
