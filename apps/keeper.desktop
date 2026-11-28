@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Comment=keeper
+Name=Keeper
+Exec=sh -c "chromium --app='http://keepersecurity.eu/vault/'"
+Icon=keeper
+Terminal=false
+Categories=Internet
+StartupNotify=true

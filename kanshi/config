@@ -87,8 +87,8 @@ profile docked-hp-hp {
 
 # --- Work Setup ---
 profile docked-work-fw13 {
-  output $FW13 disable
-  output $WORK_FLAT enable
+  output $FW13 enable position 227,1200
+  output $WORK_FLAT enable position 0,0
 }
 
 profile docked-work-hp {
