@@ -5,7 +5,8 @@
 			"headers": {
 				"Authorization": "!echo Bearer $($HOME/.local/bin/aw ai:gateway:key -e prod -a)"
 			},
-			"description": "LiteLLM MCP gateway (Grafana, Prometheus, Loki)"
+			"description": "LiteLLM MCP gateway (Grafana, Prometheus, Loki)",
+			"enabled": false
 		},
 		"awesome": {
 			"url": "https://platform-api.akind.tech/mcp",
@@ -21,7 +22,20 @@
 				"--allow-any-path"
 			],
 			"exposure": "direct",
-			"description": "Control the running SolidCraft 3D CAD app (or a headless session) to inspect, model, parameterize, render screenshots, and export designs"
+			"description": "Control the running SolidCraft 3D CAD app (or a headless session) to inspect, model, parameterize, render screenshots, and export designs",
+			"enabled": false
+		},
+		"frappe-local": {
+			"url": "http://dev.localhost:8000/api/v2/mcp",
+			"headers": {
+				"Authorization": "!cat $HOME/.config/frappe-mcp/local-auth"
+			}
+		},
+		"frappe-dev": {
+			"url": "https://frappe-1.dev.akind.tech/api/v2/mcp",
+			"headers": {
+				"Authorization": "!cat $HOME/.config/frappe-mcp/dev-auth"
+			}
 		}
 	}
 }
